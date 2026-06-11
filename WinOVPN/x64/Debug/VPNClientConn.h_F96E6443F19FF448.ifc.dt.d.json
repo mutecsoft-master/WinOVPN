@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\dev\\workspace\\winovpn_source_20260415\\winovpn\\vpnclientconn.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\dev\\workspace\\winovpn_source_20260415\\winovpn\\winovpnapi.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

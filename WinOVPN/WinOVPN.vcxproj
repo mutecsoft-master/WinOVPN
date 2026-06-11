@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{e4d08cc6-c65e-4340-b05e-6f65bacfa2af}</ProjectGuid>
+    <RootNamespace>WinOVPN</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <TargetName>$(ProjectName)d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Label="OpenVPN3Paths">
+    <OVPN3_HOME_PATH>D:\OpenVPN3\openvpn3</OVPN3_HOME_PATH>
+    <OVPN3_BUILD_PATH Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(OVPN3_HOME_PATH)\build\win-x86-debug</OVPN3_BUILD_PATH>
+    <OVPN3_BUILD_PATH Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(OVPN3_HOME_PATH)\build\win-x86-release</OVPN3_BUILD_PATH>
+    <OVPN3_BUILD_PATH Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(OVPN3_HOME_PATH)\build\win-x64-debug</OVPN3_BUILD_PATH>
+    <OVPN3_BUILD_PATH Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(OVPN3_HOME_PATH)\build\win-x64-release</OVPN3_BUILD_PATH>
+    <OVPN3_LIB_PATH>$(OVPN3_BUILD_PATH)\test\ovpncli\$(Configuration)</OVPN3_LIB_PATH>
+    <OVPN3_PKG_PATH Condition="'$(Platform)'=='Win32'">$(OVPN3_BUILD_PATH)\vcpkg_installed\x86-windows</OVPN3_PKG_PATH>
+    <OVPN3_PKG_PATH Condition="'$(Platform)'=='x64'">$(OVPN3_BUILD_PATH)\vcpkg_installed\x64-windows</OVPN3_PKG_PATH>
+    <OVPN3_PKG_INC_PATH>$(OVPN3_PKG_PATH)\include</OVPN3_PKG_INC_PATH>
+    <OVPN3_PKG_LIB_PATH Condition="'$(Configuration)'=='Debug'">$(OVPN3_PKG_PATH)\debug\lib</OVPN3_PKG_LIB_PATH>
+    <OVPN3_PKG_LIB_PATH Condition="'$(Configuration)'=='Release'">$(OVPN3_PKG_PATH)\lib</OVPN3_PKG_LIB_PATH>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;WINOVPN_EXPORTS;_WINDOWS;_USRDLL;ASIO_STANDALONE;USE_ASIO;HAVE_LZ4;_WIN32_WINNT=0x0600;TAP_WIN_COMPONENT_ID=tap0901;_CRT_SECURE_NO_WARNINGS;ASIO_DISABLE_LOCAL_SOCKETS;USE_OPENSSL;ENABLE_EXTERNAL_PKI;FMT_SHARED;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "$(OVPN3_HOME_PATH)\client" /external:I "$(OVPN3_HOME_PATH)" /external:I "$(OVPN3_PKG_INC_PATH)" /bigobj /utf-8</AdditionalOptions>
+      <DisableSpecificWarnings>4200;4146</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>true</EnableUAC>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalLibraryDirectories>"$(OVPN3_LIB_PATH)";"$(OVPN3_PKG_LIB_PATH)";%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(CoreLibraryDependencies);iphlpapi.lib;setupapi.lib;fwpuclnt.lib;rpcrt4.lib;wininet.lib;wtsapi32.lib;xkey.lib;lz4d.lib;fmtd.lib;libssl.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;WINOVPN_EXPORTS;_WINDOWS;_USRDLL;ASIO_STANDALONE;USE_ASIO;HAVE_LZ4;_WIN32_WINNT=0x0600;TAP_WIN_COMPONENT_ID=tap0901;_CRT_SECURE_NO_WARNINGS;ASIO_DISABLE_LOCAL_SOCKETS;USE_OPENSSL;ENABLE_EXTERNAL_PKI;FMT_SHARED;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "$(OVPN3_HOME_PATH)\client" /external:I "$(OVPN3_HOME_PATH)" /external:I "$(OVPN3_PKG_INC_PATH)" /bigobj /utf-8</AdditionalOptions>
+      <DisableSpecificWarnings>4200;4146</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableUAC>true</EnableUAC>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalLibraryDirectories>"$(OVPN3_LIB_PATH)";"$(OVPN3_PKG_LIB_PATH)";%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(CoreLibraryDependencies);iphlpapi.lib;setupapi.lib;fwpuclnt.lib;rpcrt4.lib;wininet.lib;wtsapi32.lib;xkey.lib;lz4.lib;fmt.lib;libssl.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;WINOVPN_EXPORTS;_WINDOWS;_USRDLL;ASIO_STANDALONE;USE_ASIO;HAVE_LZ4;_WIN32_WINNT=0x0600;TAP_WIN_COMPONENT_ID=tap0901;_CRT_SECURE_NO_WARNINGS;ASIO_DISABLE_LOCAL_SOCKETS;USE_OPENSSL;ENABLE_EXTERNAL_PKI;FMT_SHARED;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "$(OVPN3_HOME_PATH)\client" /external:I "$(OVPN3_HOME_PATH)" /external:I "$(OVPN3_PKG_INC_PATH)" /bigobj /utf-8</AdditionalOptions>
+      <DisableSpecificWarnings>4200;4146</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>true</EnableUAC>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalLibraryDirectories>"$(OVPN3_LIB_PATH)";"$(OVPN3_PKG_LIB_PATH)";%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(CoreLibraryDependencies);iphlpapi.lib;setupapi.lib;fwpuclnt.lib;rpcrt4.lib;wininet.lib;wtsapi32.lib;xkey.lib;lz4d.lib;fmtd.lib;libssl.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;WINOVPN_EXPORTS;_WINDOWS;_USRDLL;ASIO_STANDALONE;USE_ASIO;HAVE_LZ4;_WIN32_WINNT=0x0600;TAP_WIN_COMPONENT_ID=tap0901;_CRT_SECURE_NO_WARNINGS;ASIO_DISABLE_LOCAL_SOCKETS;USE_OPENSSL;ENABLE_EXTERNAL_PKI;FMT_SHARED;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "$(OVPN3_HOME_PATH)\client" /external:I "$(OVPN3_HOME_PATH)" /external:I "$(OVPN3_PKG_INC_PATH)" /bigobj /utf-8</AdditionalOptions>
+      <DisableSpecificWarnings>4200;4146</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableUAC>true</EnableUAC>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalLibraryDirectories>"$(OVPN3_LIB_PATH)";"$(OVPN3_PKG_LIB_PATH)";%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(CoreLibraryDependencies);iphlpapi.lib;setupapi.lib;fwpuclnt.lib;rpcrt4.lib;wininet.lib;wtsapi32.lib;xkey.lib;lz4.lib;fmt.lib;libssl.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="VPNClientConn.h" />
+    <ClInclude Include="WinOvpnApi.h" />
+    <ClInclude Include="WinVPNClientConn.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="VPNClientConn.cpp" />
+    <ClCompile Include="$(OVPN3_HOME_PATH)\openvpn\crypto\data_epoch.cpp" />
+    <ClCompile Include="WinOvpnApi.cpp" />
+    <ClCompile Include="WinVPNClientConn.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\pch.obj",
+            "outputs": [
+                "x64\\Debug\\pch.h_41DAE9BF58922D62.ifc.dt.module.json",
+                "x64\\Debug\\pch.h_41DAE9BF58922D62.ifc.dt.d.json",
+                "x64\\Debug\\pch.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\dev\\workspace\\WinOVPN_Source_20260415\\WinOVPN\\pch.h",
+                    "source-path": "c:\\dev\\workspace\\winovpn_source_20260415\\winovpn\\pch.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
