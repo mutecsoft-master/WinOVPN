@@ -1,0 +1,42 @@
+# Visual Studio user/local files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+Win32/
+
+# Visual C++ generated files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.log
+*.ifc
+*.recipe
+*.dt.d.json
+*.dt.module.json
+*.dt.module.json.command
+
+# NuGet / packages
+packages/
+*.nupkg
+
+# OS/editor files
+Thumbs.db
+Desktop.ini
+.DS_Store

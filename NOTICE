@@ -1,0 +1,21 @@
+WinOVPN
+
+This product uses OpenVPN 3.
+
+OpenVPN 3 source repository:
+https://github.com/OpenVPN/openvpn3
+
+OpenVPN 3 commit/tag used for this release:
+TO_BE_FILLED_BEFORE_RELEASE
+
+OpenVPN 3 is distributed under GNU Affero General Public License version 3
+or Mozilla Public License Version 2.0.
+
+WinOVPN is distributed under Mozilla Public License Version 2.0.
+See LICENSE for the full license text.
+
+WinOVPN source repository:
+TO_BE_FILLED_BEFORE_RELEASE
+
+OpenVPN is a trademark of OpenVPN Inc. This project is not affiliated with,
+endorsed by, or sponsored by OpenVPN Inc.
